@@ -8,8 +8,8 @@
 class VibeHero < Formula
   desc "Kanban board that runs Claude Code on your cards"
   homepage "https://vibehero.platinumvertical.com"
-  url "https://vibehero.platinumvertical.com/v1/releases/2.5.17/vibe-hero-2.5.17.tar.gz"
-  sha256 "7b43773d6064d8a1e7840afa0b3dd82364430766579d4609768da4ba826b9ceb"
+  url "https://vibehero.platinumvertical.com/v1/releases/2.5.18/vibe-hero-2.5.18.tar.gz"
+  sha256 "3e3790d89ad37ae9e19fd6e9b1fdbb834d6d2c216dc5f817f00351b50235f465"
   # Proprietary: the end-user agreement ships in the release as EULA.md.
   license :cannot_represent
 
